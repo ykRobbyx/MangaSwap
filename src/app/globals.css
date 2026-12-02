@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background-color: #faf8f4;
+  color: #111111;
+  background-image: radial-gradient(rgba(17, 17, 17, 0.08) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+.manga-panel {
+  @apply border-2 border-ink bg-white shadow-panel;
+}
+
+.manga-btn-primary {
+  @apply inline-flex items-center justify-center gap-2 border-2 border-ink bg-crimson px-5 py-3 text-sm font-extrabold uppercase tracking-wide text-white shadow-panel-sm transition-transform hover:-translate-x-0.5 hover:-translate-y-0.5 active:translate-x-0 active:translate-y-0 disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+.manga-btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 border-2 border-ink bg-paper px-5 py-3 text-sm font-bold uppercase tracking-wide text-ink shadow-panel-sm transition-transform hover:-translate-x-0.5 hover:-translate-y-0.5 active:translate-x-0 active:translate-y-0;
+}
